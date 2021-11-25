@@ -24,7 +24,9 @@ TODO: adicionar módulos restantes
 * [TAG Reaplicador](https://github.com/ipti/br.tag.app.reaplicador)
 * [TAG Sincronização](https://github.com/ipti/br.tag.app.sync)
 * [TAG API v2](https://github.com/ipti/br.tag.api.v2)
-Legados
+
+### Legados
+
 * [TAG (legado)](https://github.com/ipti/br.tag)
 * [TAG APP (legado)](https://github.com/ipti/br.tag.app)
 * [TAG API (legado)](https://github.com/ipti/br.tag.api)
