@@ -18,11 +18,17 @@ O TAG é dividido em módulos, tanto o código quanto essa Wiki é dividida segu
 
 TODO: adicionar módulos restantes
 
-## Repositórios vinculados
+## Repositórios vinculados (spin-offs)
 
-* TAG UI (design system)
-* TAG Reaplicador
-* TAG Sincronização
-* TAG API v1
-* TAG API v2
-* TAG (legado)
+* [TAG UI (design system)](https://github.com/ipti/br.tag.app.ui)
+* [TAG Reaplicador](https://github.com/ipti/br.tag.app.reaplicador)
+* [TAG Sincronização](https://github.com/ipti/br.tag.app.sync)
+* [TAG API v2](https://github.com/ipti/br.tag.api.v2)
+Legados
+* [TAG (legado)](https://github.com/ipti/br.tag)
+* [TAG APP (legado)](https://github.com/ipti/br.tag.app)
+* [TAG API (legado)](https://github.com/ipti/br.tag.api)
+* [TAG Reaplicador API (legado)](https://github.com/ipti/br.tag.webservice.reaplicador)
+
+
+
