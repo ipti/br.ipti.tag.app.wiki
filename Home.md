@@ -11,10 +11,19 @@ Bem vindo ao wiki do br.ipti.tag.app!
 
 O TAG é dividido em módulos, tanto o código quanto essa Wiki é dividida seguindo esse modelo, dentro de cada página de módulo, você pode encontrar as informações de documentação de cada um dos módulos
 
+* Auth
 * Alunos (student)
+  * Listagem (list)
+  * Matricula (enrollment)
+  * Matricula rápida (fast_enrollment)
 * Professores (teacher)
+  * Listagem (list)
 * Merenda (meals)
+  * Cardápios (meals_menu) 
+  * Estoque (stock)
 * Turmas (classroom)
+  * Criação (create)
+  * Listagem (list)
 
 TODO: adicionar módulos restantes
 
