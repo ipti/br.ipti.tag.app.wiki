@@ -5,7 +5,7 @@ Bem vindo ao wiki do br.ipti.tag.app!
 * [Design system](https://www.figma.com/file/I96XXUs24arHro9Ucu8xZx/SuperTag-Design-System)
 * [TAG Desktop](https://www.figma.com/file/9FarHYblrHMJWAETeOLe2Y/SuperTag-Desktop)
 * [App professor](https://www.figma.com/file/4mFxtnDruee1MN3i6Hd3VF/App-professor)
-* [TAG Responsivo/app](https://www.figma.com/file/dv8kcZy20cMkHrEhdasGMt/SuperTag-)
+* [TAG Responsivo/app](https://www.figma.com/file/dv8kcZy20cMkHrEhdasGMt/SuperTag-Responsivo)
 * [Acesso ao TAG antigo](https://demo.tag.ong.br/) - Requisitar login e senha de acesso
 
 
