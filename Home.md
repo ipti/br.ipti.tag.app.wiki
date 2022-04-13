@@ -16,7 +16,7 @@ O TAG é dividido em módulos, tanto o código quanto essa Wiki é dividida segu
 * Auth
 * Alunos (student)
   * Listagem (list)
-  * Matricula (enrollment)
+  * [Matricula (enrollment)](https://github.com/ipti/br.ipti.tag.app/wiki/Matr%C3%ADcula)
   * Matricula rápida (fast_enrollment)
 * Professores (teacher)
   * Listagem (list)
