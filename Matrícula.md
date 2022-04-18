@@ -29,6 +29,9 @@ Informações como nome, data de nascimento e sexo
 | Sexo               | Sexo do aluno                                              | Seletor | Itens Sexo          | * Obrigatório;<br>* Inteiro positivo;<br>* Existe na lista de itens Sexo;          | 1                  |
 | Nacionalidade      | Nacionalidade do aluno como no <br>documento de identidade | Seletor | Itens Nacionalidade | * Obrigatório;<br>* Inteiro positivo;<br>* Existe na lista de itens Nacionalidade; | 1                  |
 | Filiaçao           | Tipo de filiaçao do aluno                                  | Seletor | Itens Filiação      | * Obrigatório;<br>* Inteiro positivo;<br>* Existe na lista de itens Filiação;      | 1                  |
+| Restrição alimentar| Restrições alimentares dos alunos                          | Texto | -      |  Opcional     | Diabetes                  |
+
+
 
 ## Enumeradores
 
